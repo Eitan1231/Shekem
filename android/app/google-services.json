@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "514366757950",
+    "project_id": "shekem-project",
+    "storage_bucket": "shekem-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514366757950:android:1a56db81974dcfa996056f",
+        "android_client_info": {
+          "package_name": "com.example.untitled2111"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS9pq5wZ6XmLd7xch4KpFhNqpTfbKS1js"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
